@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.gitignore
+.DS_Store
+*.log
